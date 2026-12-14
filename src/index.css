@@ -1,0 +1,9 @@
+.pass {
+  border: 1px solid black;
+
+}
+
+.pass #input {
+  border: 0px;
+  outline: none;
+}
